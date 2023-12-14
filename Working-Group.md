@@ -1,4 +1,4 @@
-Welcome to the DIRV_India wiki!
+Welcome to the DIRV_India Working Group wiki!
 
 
 
