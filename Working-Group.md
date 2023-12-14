@@ -9,6 +9,6 @@ Welcome to the DIRV_India Working Group wiki!
 
 [Systems/IP]()
 
-[Platforms] ()
+[Platforms]()
 
 
